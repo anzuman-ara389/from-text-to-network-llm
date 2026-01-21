@@ -1,0 +1,121 @@
+subject,predicate,object,year,used_fallback
+Cintas Corporation,discusses_risk,inflation,2023,1
+Cintas Corporation,discusses_risk,labor_costs,2023,1
+"Brown & Brown, Inc.",discusses_risk,interest_rates,2024,1
+"Brown & Brown, Inc.",discusses_risk,competition_pricing,2024,1
+3M Company,discusses_risk,supply_chain,2024,1
+3M Company,discusses_risk,fx_currency,2024,1
+Apple Inc.,discusses_risk,demand_slowdown,2024,1
+Apple Inc.,discusses_risk,fx_currency,2024,1
+"Builders FirstSource, Inc.",discusses_risk,interest_rates,2023,1
+"Builders FirstSource, Inc.",discusses_risk,supply_chain,2023,1
+Walmart Inc.,discusses_risk,supply_chain,2022,1
+Walmart Inc.,discusses_risk,labor_costs,2022,1
+Verizon Communications Inc.,discusses_risk,interest_rates,2023,1
+Verizon Communications Inc.,discusses_risk,supply_chain,2023,1
+"The Goldman Sachs Group, Inc.",discusses_risk,interest_rates,2023,1
+"The Goldman Sachs Group, Inc.",discusses_risk,geopolitics,2023,1
+Schlumberger Limited,discusses_risk,geopolitics,2024,1
+Schlumberger Limited,discusses_risk,demand_slowdown,2024,1
+"Match Group, Inc.",discusses_risk,labor_costs,2023,1
+"Match Group, Inc.",discusses_risk,fx_currency,2023,1
+Costco Wholesale Corporation,discusses_risk,supply_chain,2023,1
+Costco Wholesale Corporation,discusses_risk,demand_slowdown,2023,1
+The Clorox Company,discusses_risk,inflation,2022,1
+The Clorox Company,discusses_risk,supply_chain,2022,1
+STERIS plc,discusses_risk,supply_chain,2023,1
+STERIS plc,discusses_risk,demand_slowdown,2023,1
+"Netflix, Inc.",discusses_risk,fx_currency,2024,1
+"Netflix, Inc.",discusses_risk,competition_pricing,2024,1
+The J. M. Smucker Company,discusses_risk,demand_slowdown,2024,1
+The J. M. Smucker Company,discusses_risk,inflation,2024,1
+Oracle Corporation,discusses_risk,supply_chain,2022,1
+Oracle Corporation,discusses_risk,demand_slowdown,2022,1
+Costco Wholesale Corporation,discusses_risk,supply_chain,2022,1
+Costco Wholesale Corporation,discusses_risk,inflation,2022,1
+"BlackRock, Inc.",discusses_risk,geopolitics,2022,1
+"BlackRock, Inc.",discusses_risk,interest_rates,2022,1
+NXP Semiconductors N.V.,discusses_risk,supply_chain,2022,1
+NXP Semiconductors N.V.,discusses_risk,inflation,2022,1
+The Clorox Company,discusses_risk,demand_slowdown,2024,1
+The Clorox Company,discusses_risk,competition_pricing,2024,1
+GoDaddy Inc.,discusses_risk,fx_currency,2022,1
+GoDaddy Inc.,discusses_risk,inflation,2022,1
+Carrier Global Corporation,discusses_risk,supply_chain,2022,1
+Carrier Global Corporation,discusses_risk,inflation,2022,1
+Federal Realty Investment Trust,discusses_risk,interest_rates,2023,1
+Federal Realty Investment Trust,discusses_risk,inflation,2023,1
+3M Company,discusses_risk,demand_slowdown,2023,1
+3M Company,discusses_risk,geopolitics,2023,1
+"PepsiCo, Inc.",discusses_risk,geopolitics,2023,1
+"PepsiCo, Inc.",discusses_risk,inflation,2023,1
+eBay Inc.,discusses_risk,fx_currency,2023,1
+eBay Inc.,discusses_risk,supply_chain,2023,1
+IQVIA Holdings Inc.,discusses_risk,fx_currency,2024,1
+IQVIA Holdings Inc.,discusses_risk,interest_rates,2024,1
+NiSource Inc.,discusses_risk,interest_rates,2023,1
+NiSource Inc.,discusses_risk,inflation,2023,1
+"Micron Technology, Inc.",discusses_risk,geopolitics,2022,1
+"Micron Technology, Inc.",discusses_risk,inflation,2022,1
+Aon plc,discusses_risk,fx_currency,2023,1
+Aon plc,discusses_risk,inflation,2023,1
+IDEX Corporation,discusses_risk,interest_rates,2024,1
+IDEX Corporation,discusses_risk,supply_chain,2024,1
+Howmet Aerospace Inc.,discusses_risk,geopolitics,2022,1
+Howmet Aerospace Inc.,discusses_risk,labor_costs,2022,1
+"Marriott International, Inc.",discusses_risk,fx_currency,2024,1
+"Marriott International, Inc.",discusses_risk,interest_rates,2024,1
+Morgan Stanley,discusses_risk,demand_slowdown,2024,1
+Morgan Stanley,discusses_risk,interest_rates,2024,1
+Pinnacle West Capital Corporation,discusses_risk,interest_rates,2023,1
+Pinnacle West Capital Corporation,discusses_risk,labor_costs,2023,1
+Realty Income Corporation,discusses_risk,interest_rates,2024,1
+Realty Income Corporation,discusses_risk,inflation,2024,1
+"PulteGroup, Inc.",discusses_risk,demand_slowdown,2024,1
+"PulteGroup, Inc.",discusses_risk,inflation,2024,1
+Ralph Lauren Corporation,discusses_risk,supply_chain,2022,1
+Ralph Lauren Corporation,discusses_risk,fx_currency,2022,1
+Gen Digital Inc.,discusses_risk,interest_rates,2024,1
+Gen Digital Inc.,discusses_risk,fx_currency,2024,1
+"Fiserv, Inc.",discusses_risk,interest_rates,2023,1
+"Fiserv, Inc.",discusses_risk,inflation,2023,1
+Realty Income Corporation,discusses_risk,interest_rates,2024,1
+Realty Income Corporation,discusses_risk,fx_currency,2024,1
+Comcast Corporation,discusses_risk,interest_rates,2024,1
+Comcast Corporation,discusses_risk,demand_slowdown,2024,1
+"Cardinal Health, Inc.",discusses_risk,inflation,2024,1
+"Cardinal Health, Inc.",discusses_risk,supply_chain,2024,1
+The Hershey Company,discusses_risk,geopolitics,2022,1
+The Hershey Company,discusses_risk,inflation,2022,1
+"UDR, Inc.",discusses_risk,interest_rates,2023,1
+"UDR, Inc.",discusses_risk,labor_costs,2023,1
+Willis Towers Watson Public Limited Company,discusses_risk,labor_costs,2022,1
+Willis Towers Watson Public Limited Company,discusses_risk,demand_slowdown,2022,1
+ConocoPhillips,discusses_risk,fx_currency,2024,1
+ConocoPhillips,discusses_risk,geopolitics,2024,1
+Eastman Chemical Company,discusses_risk,supply_chain,2024,1
+Eastman Chemical Company,discusses_risk,inflation,2024,1
+KLA Corporation,discusses_risk,demand_slowdown,2023,1
+KLA Corporation,discusses_risk,interest_rates,2023,1
+"PulteGroup, Inc.",discusses_risk,inflation,2022,1
+"PulteGroup, Inc.",discusses_risk,interest_rates,2022,1
+Hilton Worldwide Holdings Inc.,discusses_risk,fx_currency,2023,1
+Hilton Worldwide Holdings Inc.,discusses_risk,competition_pricing,2023,1
+"Cadence Design Systems, Inc.",discusses_risk,demand_slowdown,2023,1
+"Cadence Design Systems, Inc.",discusses_risk,supply_chain,2023,1
+Zebra Technologies Corporation,discusses_risk,demand_slowdown,2023,1
+Zebra Technologies Corporation,discusses_risk,supply_chain,2023,1
+"Hologic, Inc.",discusses_risk,fx_currency,2023,1
+"Hologic, Inc.",discusses_risk,interest_rates,2023,1
+Masco Corporation,discusses_risk,supply_chain,2022,1
+Masco Corporation,discusses_risk,demand_slowdown,2022,1
+"Applied Materials, Inc.",discusses_risk,supply_chain,2024,1
+"Applied Materials, Inc.",discusses_risk,demand_slowdown,2024,1
+The AES Corporation,discusses_risk,interest_rates,2024,1
+The AES Corporation,discusses_risk,fx_currency,2024,1
+Hubbell Incorporated,discusses_risk,supply_chain,2024,1
+Hubbell Incorporated,discusses_risk,demand_slowdown,2024,1
+"Palo Alto Networks, Inc.",discusses_risk,labor_costs,2023,1
+"Palo Alto Networks, Inc.",discusses_risk,demand_slowdown,2023,1
+The Kraft Heinz Company,discusses_risk,competition_pricing,2023,1
+The Kraft Heinz Company,discusses_risk,inflation,2023,1

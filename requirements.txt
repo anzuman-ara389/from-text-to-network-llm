@@ -1,0 +1,10 @@
+python
+pandas
+numpy
+matplotlib
+networkx
+datasets
+transformers
+torch
+scikit-learn
+tqdm

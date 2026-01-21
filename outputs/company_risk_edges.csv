@@ -1,0 +1,118 @@
+company,risk,weight
+Realty Income Corporation,interest_rates,2
+"PulteGroup, Inc.",inflation,2
+Costco Wholesale Corporation,supply_chain,2
+3M Company,demand_slowdown,1
+"Palo Alto Networks, Inc.",labor_costs,1
+Realty Income Corporation,inflation,1
+Realty Income Corporation,fx_currency,1
+Ralph Lauren Corporation,supply_chain,1
+Ralph Lauren Corporation,fx_currency,1
+"PulteGroup, Inc.",interest_rates,1
+"PulteGroup, Inc.",demand_slowdown,1
+Pinnacle West Capital Corporation,labor_costs,1
+Pinnacle West Capital Corporation,interest_rates,1
+"PepsiCo, Inc.",inflation,1
+"PepsiCo, Inc.",geopolitics,1
+"Palo Alto Networks, Inc.",demand_slowdown,1
+Oracle Corporation,supply_chain,1
+Oracle Corporation,demand_slowdown,1
+NiSource Inc.,interest_rates,1
+NiSource Inc.,inflation,1
+"Netflix, Inc.",fx_currency,1
+"Netflix, Inc.",competition_pricing,1
+NXP Semiconductors N.V.,supply_chain,1
+NXP Semiconductors N.V.,inflation,1
+Morgan Stanley,interest_rates,1
+Morgan Stanley,demand_slowdown,1
+"Micron Technology, Inc.",inflation,1
+"Micron Technology, Inc.",geopolitics,1
+STERIS plc,demand_slowdown,1
+STERIS plc,supply_chain,1
+"Match Group, Inc.",fx_currency,1
+The Kraft Heinz Company,competition_pricing,1
+eBay Inc.,fx_currency,1
+Zebra Technologies Corporation,supply_chain,1
+Zebra Technologies Corporation,demand_slowdown,1
+Willis Towers Watson Public Limited Company,labor_costs,1
+Willis Towers Watson Public Limited Company,demand_slowdown,1
+Walmart Inc.,supply_chain,1
+Walmart Inc.,labor_costs,1
+Verizon Communications Inc.,supply_chain,1
+Verizon Communications Inc.,interest_rates,1
+"UDR, Inc.",labor_costs,1
+"UDR, Inc.",interest_rates,1
+The Kraft Heinz Company,inflation,1
+The J. M. Smucker Company,inflation,1
+Schlumberger Limited,demand_slowdown,1
+The J. M. Smucker Company,demand_slowdown,1
+The Hershey Company,inflation,1
+The Hershey Company,geopolitics,1
+"The Goldman Sachs Group, Inc.",interest_rates,1
+"The Goldman Sachs Group, Inc.",geopolitics,1
+The Clorox Company,supply_chain,1
+The Clorox Company,inflation,1
+The Clorox Company,demand_slowdown,1
+The Clorox Company,competition_pricing,1
+The AES Corporation,interest_rates,1
+The AES Corporation,fx_currency,1
+Schlumberger Limited,geopolitics,1
+"Match Group, Inc.",labor_costs,1
+Masco Corporation,supply_chain,1
+3M Company,fx_currency,1
+Costco Wholesale Corporation,demand_slowdown,1
+ConocoPhillips,fx_currency,1
+Comcast Corporation,interest_rates,1
+Comcast Corporation,demand_slowdown,1
+Cintas Corporation,labor_costs,1
+Cintas Corporation,inflation,1
+Carrier Global Corporation,supply_chain,1
+Carrier Global Corporation,inflation,1
+"Cardinal Health, Inc.",supply_chain,1
+"Cardinal Health, Inc.",inflation,1
+"Cadence Design Systems, Inc.",supply_chain,1
+"Cadence Design Systems, Inc.",demand_slowdown,1
+"Builders FirstSource, Inc.",supply_chain,1
+"Builders FirstSource, Inc.",interest_rates,1
+"Brown & Brown, Inc.",interest_rates,1
+"Brown & Brown, Inc.",competition_pricing,1
+"BlackRock, Inc.",interest_rates,1
+"BlackRock, Inc.",geopolitics,1
+"Applied Materials, Inc.",supply_chain,1
+"Applied Materials, Inc.",demand_slowdown,1
+Apple Inc.,fx_currency,1
+Apple Inc.,demand_slowdown,1
+Aon plc,inflation,1
+Aon plc,fx_currency,1
+3M Company,supply_chain,1
+3M Company,geopolitics,1
+ConocoPhillips,geopolitics,1
+Costco Wholesale Corporation,inflation,1
+Masco Corporation,demand_slowdown,1
+Eastman Chemical Company,inflation,1
+"Marriott International, Inc.",interest_rates,1
+"Marriott International, Inc.",fx_currency,1
+KLA Corporation,interest_rates,1
+KLA Corporation,demand_slowdown,1
+IQVIA Holdings Inc.,interest_rates,1
+IQVIA Holdings Inc.,fx_currency,1
+IDEX Corporation,supply_chain,1
+IDEX Corporation,interest_rates,1
+Hubbell Incorporated,supply_chain,1
+Hubbell Incorporated,demand_slowdown,1
+Howmet Aerospace Inc.,labor_costs,1
+Howmet Aerospace Inc.,geopolitics,1
+"Hologic, Inc.",interest_rates,1
+"Hologic, Inc.",fx_currency,1
+Hilton Worldwide Holdings Inc.,fx_currency,1
+Hilton Worldwide Holdings Inc.,competition_pricing,1
+GoDaddy Inc.,inflation,1
+GoDaddy Inc.,fx_currency,1
+Gen Digital Inc.,interest_rates,1
+Gen Digital Inc.,fx_currency,1
+"Fiserv, Inc.",interest_rates,1
+"Fiserv, Inc.",inflation,1
+Federal Realty Investment Trust,interest_rates,1
+Federal Realty Investment Trust,inflation,1
+Eastman Chemical Company,supply_chain,1
+eBay Inc.,supply_chain,1
